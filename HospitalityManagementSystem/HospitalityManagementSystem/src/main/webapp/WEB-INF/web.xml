@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app metadata-complete="true" version="4.0"
+xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee
+http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xmlns="http://xmlns.jcp.org/xml/ns/javaee">
+  <display-name>HospitalityManagement</display-name>
+
+
+ 
+
+
+
+  <servlet>
+    <servlet-name>LoginServlet</servlet-name>
+    <servlet-class>LoginServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>LoginServlet</servlet-name>
+    <url-pattern>/LoginServlet</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>LogoutServlet</servlet-name>
+    <servlet-class>LogoutServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>LogoutServlet</servlet-name>
+    <url-pattern>/LogoutServlet</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>ReservationServlet</servlet-name>
+    <servlet-class>ReservationServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>ReservationServlet</servlet-name>
+    <url-pattern>/ReservationServlet</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>RoomServlet</servlet-name>
+    <servlet-class>RoomServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>RoomServlet</servlet-name>
+    <url-pattern>/RoomServlet</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>GuestServlet</servlet-name>
+    <servlet-class>GuestServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>GuestServlet</servlet-name>
+    <url-pattern>/GuestServlet</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>ReportServlet</servlet-name>
+    <servlet-class>ReportServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>ReportServlet</servlet-name>
+    <url-pattern>/ReportServlet</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>AddReservationServlet</servlet-name>
+    <servlet-class>AddReservationServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>AddReservationServlet</servlet-name>
+    <url-pattern>/AddReservationServlet</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>ViewReservationsServlet</servlet-name>
+    <servlet-class>ViewReservationsServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>ViewReservationsServlet</servlet-name>
+    <url-pattern>/ViewReservationsServlet</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>CancelReservationServlet</servlet-name>
+    <servlet-class>CancelReservationServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>CancelReservationServlet</servlet-name>
+    <url-pattern>/CancelReservationServlet</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>CheckInServlet</servlet-name>
+    <servlet-class>CheckInServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>CheckInServlet</servlet-name>
+    <url-pattern>/CheckInServlet</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>CheckOutServlet</servlet-name>
+    <servlet-class>CheckOutServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>CheckOutServlet</servlet-name>
+    <url-pattern>/CheckOutServlet</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>AddRoomServlet</servlet-name>
+    <servlet-class>AddRoomServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>AddRoomServlet</servlet-name>
+    <url-pattern>/AddRoomServlet</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>ViewRoomsServlet</servlet-name>
+    <servlet-class>ViewRoomsServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>ViewRoomsServlet</servlet-name>
+    <url-pattern>/ViewRoomsServlet</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>EditRoomServlet</servlet-name>
+    <servlet-class>EditRoomServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>EditRoomServlet</servlet-name>
+    <url-pattern>/EditRoomServlet</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>DeleteRoomServlet</servlet-name>
+    <servlet-class>DeleteRoomServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>DeleteRoomServlet</servlet-name>
+    <url-pattern>/DeleteRoomServlet</url-pattern>
+  </servlet-mapping>
+
+  <welcome-file-list>
+    <welcome-file>index.jsp</welcome-file>
+  </welcome-file-list>
+
+</web-app>
